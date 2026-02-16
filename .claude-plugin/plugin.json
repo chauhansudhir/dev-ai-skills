@@ -1,0 +1,8 @@
+{
+  "name": "dev-ai-skills",
+  "version": "1.0.0",
+  "description": "Developer workflow skills: branch setup, cross-model code review, test generation with coverage, and pre-PR readiness checks",
+  "author": {
+    "name": "suchauhan"
+  }
+}

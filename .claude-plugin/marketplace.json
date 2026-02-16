@@ -1,0 +1,22 @@
+{
+  "name": "dev-ai-skills",
+  "owner": {
+    "name": "suchauhan"
+  },
+  "metadata": {
+    "description": "Developer workflow skills: structured thinking, implementation planning, branch setup, cross-model code review, test generation, and pre-PR readiness checks"
+  },
+  "plugins": [
+    {
+      "name": "dev-ai-skills",
+      "source": "./",
+      "description": "Developer workflow skills: branch setup, cross-model code review, test generation with coverage, and pre-PR readiness checks",
+      "version": "1.0.0",
+      "author": {
+        "name": "suchauhan"
+      },
+      "category": "development",
+      "tags": ["developer-tools", "code-review", "testing", "workflow", "pr-automation"]
+    }
+  ]
+}
